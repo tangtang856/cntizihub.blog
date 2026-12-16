@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="cntizihub.blog 机场梯子推荐与网络代理知识库封面">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f4c5c"/>
+      <stop offset="100%" stop-color="#164e63"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1020" cy="140" r="170" fill="#2ec4b6" opacity="0.14"/>
+  <circle cx="180" cy="520" r="140" fill="#38bdf8" opacity="0.12"/>
+  <rect x="80" y="90" width="210" height="44" rx="22" fill="#ffffff" opacity="0.14"/>
+  <text x="185" y="119" text-anchor="middle" fill="#e0f2fe" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600">cntizihub.blog</text>
+  <text x="80" y="245" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="56" font-weight="700">CN梯子百科与知识库</text>
+  <text x="80" y="320" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30">机场梯子推荐 · 概念百科 · 使用教程 · 深度测评</text>
+  <g transform="translate(80, 410)">
+    <rect width="230" height="90" rx="12" fill="#ffffff" opacity="0.1"/>
+    <text x="24" y="40" fill="#2ec4b6" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700">知识百科</text>
+    <text x="24" y="70" fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16">协议、专线与术语梳理</text>
+    <rect x="260" width="230" height="90" rx="12" fill="#ffffff" opacity="0.1"/>
+    <text x="284" y="40" fill="#2ec4b6" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700">机场推荐</text>
+    <text x="284" y="70" fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16">按场景拆解选购标准</text>
+    <rect x="520" width="230" height="90" rx="12" fill="#ffffff" opacity="0.1"/>
+    <text x="544" y="40" fill="#2ec4b6" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700">实战教程</text>
+    <text x="544" y="70" fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16">客户端配置与分流排错</text>
+  </g>
+</svg>

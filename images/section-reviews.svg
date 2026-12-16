@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="机场测评波形与延迟检测实验室图">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191029"/><stop offset="100%" stop-color="#2c1646"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#g4)"/>
+  <g stroke="#c084fc" stroke-opacity="0.16" stroke-width="1">
+    <line x1="80" y1="140" x2="880" y2="140"/><line x1="80" y1="220" x2="880" y2="220"/>
+    <line x1="80" y1="300" x2="880" y2="300"/><line x1="80" y1="380" x2="880" y2="380"/>
+  </g>
+  <path d="M80 340 Q180 320, 260 260 T440 210 T640 185 T880 165" fill="none" stroke="#38bdf8" stroke-width="4.5"/>
+  <path d="M80 370 Q190 355, 290 315 T490 295 T690 265 T880 250" fill="none" stroke="#c084fc" stroke-width="3.5" stroke-dasharray="10 6"/>
+  <circle cx="440" cy="210" r="9" fill="#38bdf8"/><circle cx="640" cy="185" r="9" fill="#38bdf8"/>
+  <rect x="80" y="72" width="240" height="44" rx="22" fill="#3b0764" stroke="#c084fc" stroke-opacity="0.6"/>
+  <text x="200" y="100" text-anchor="middle" fill="#f3e8ff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">晚高峰实测波形分析</text>
+  <rect x="650" y="395" width="230" height="82" rx="12" fill="#22133a" stroke="#a855f7" stroke-opacity="0.5"/>
+  <text x="676" y="428" fill="#e9d5ff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">延迟抖动 · 丢包率</text>
+  <text x="676" y="458" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14">单线程吞吐 / 出口洁净度</text>
+</svg>

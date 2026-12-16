@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>iOS Quantumult X（圈X）导入订阅链接与基础分流配置教程 | CN梯子百科</title>
+  <meta name="description" content="面向 iOS 用户的实操指南：iOS Quantumult X（圈X）导入订阅链接与基础分流配置教程。预计耗时 约 12 分钟，附带准备工作、分步操作与常见报错排查。" />
+  <link rel="canonical" href="https://cntizihub.blog/tutorials/tutorial-022.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="iOS Quantumult X（圈X）导入订阅链接与基础分流配置教程 | CN梯子百科" />
+  <meta property="og:description" content="面向 iOS 用户的实操指南：iOS Quantumult X（圈X）导入订阅链接与基础分流配置教程。预计耗时 约 12 分钟，附带准备工作、分步操作与常见报错排查。" />
+  <meta property="og:url" content="https://cntizihub.blog/tutorials/tutorial-022.html" />
+  <meta property="og:image" content="https://cntizihub.blog/images/section-tutorials.svg" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳转到正文内容</a>
+  <header class="float-header">
+    <div class="float-bar">
+      <a class="brand-mark" href="../index.html"><img src="../favicon.svg" alt="" width="24" height="24" aria-hidden="true" /><span>CN梯子百科</span><span class="brand-tag">cntizihub.blog</span></a>
+      <nav class="pill-nav" aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../wiki/index.html">知识百科</a>
+        <a href="../recommend/index.html">机场推荐</a>
+        <a href="../rankings/index.html">机场排行</a>
+        <a href="../reviews/index.html">机场测评</a>
+        <a href="../tutorials/index.html" aria-current="page">使用教程</a>
+        <a href="../blog/index.html">博客文章</a>
+        <a href="../categories/index.html">分类归档</a>
+      </nav>
+      <div class="bar-right"><button type="button" class="bar-contact" id="contact-modal-btn" data-contact-href="../contact/index.html" aria-haspopup="dialog">✉ 联络我们</button><a class="bar-search" href="../search/index.html" aria-label="站内搜索">⌕ 搜索</a><button type="button" class="menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-panel">菜单</button></div>
+    </div>
+    <nav class="mobile-panel" id="mobile-panel" aria-label="移动端导航">
+      <ul>
+        <li><a href="../index.html">首页</a></li>
+        <li><a href="../wiki/index.html">知识百科</a></li>
+        <li><a href="../recommend/index.html">机场推荐</a></li>
+        <li><a href="../rankings/index.html">机场排行</a></li>
+        <li><a href="../reviews/index.html">机场测评</a></li>
+        <li><a href="../tutorials/index.html">使用教程</a></li>
+        <li><a href="../blog/index.html">博客文章</a></li>
+        <li><a href="../categories/index.html">分类归档</a></li>
+        <li><a href="../search/index.html">站内搜索</a></li>
+        <li><a href="../about/index.html">关于本站</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main-content" class="stage">
+    <div class="reader-wrap">
+      <nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="../index.html">首页</a></li><li><a href="index.html">使用教程</a></li><li><span aria-current="page">教程 #022</span></li></ol></nav>
+      <article class="doc-article">
+        <header class="article-header">
+          <div class="card-meta"><a class="badge" href="index.html">使用教程</a><a class="badge badge-neutral" href="../categories/client-tutorials.html">客户端教程</a><span class="badge badge-amber">iOS · 进阶配置 · 约 12 分钟</span></div>
+          <h1>iOS Quantumult X（圈X）导入订阅链接与基础分流配置教程</h1>
+          <div class="article-meta-bar"><span>作者：CN梯子百科编辑部</span><span>编号：TUT-022</span><span>更新：<time datetime="2027-12-16">2027-12-16</time></span></div>
+        </header>
+
+        <details class="inline-toc" open>
+          <summary>本页章节目录（点击展开 / 收起）</summary>
+          <ul>
+            <li><a href="#prep">一、适用范围与准备工作</a></li>
+            <li><a href="#steps">二、分步操作流程</a></li>
+            <li><a href="#verify">三、效果验证与常见排查</a></li>
+          </ul>
+        </details>
+
+        <div class="summary-box">
+          <p class="summary-box-title">教程要点速览</p>
+          <p>本教程适用于 <strong>iOS</strong> 环境（难度：进阶配置，预计耗时：约 12 分钟），按“准备环境 → 核心配置 → 连通验证”三阶段完成操作，帮助你安全稳定地落实「iOS Quantumult X（圈X）导入订阅链接与基础分流配置教程」。</p>
+        </div>
+
+        <div class="prose">
+          <h2 id="prep">一、适用范围与准备工作</h2>
+          <ul>
+            <li>确认终端设备当前已连接基础网络，并提前校准系统日期与时间（时间误差超过 60 秒易导致 TLS/协议握手超时）。</li>
+            <li>准备好服务商后台提供的有效订阅链接（若尚未选择服务商，可先参考<a href="../recommend/index.html">机场梯子推荐指南</a>或<a href="../rankings/index.html">16 大机场排行</a>）。</li>
+            <li>关闭同一设备上正在运行的其他冲突 VPN、加速器或冗余浏览器代理插件，避免端口占用。</li>
+          </ul>
+
+          <h2 id="steps">二、分步操作流程</h2>
+          <ol>
+            <li><strong>获取并核对客户端版本</strong>：优先从开源项目官方 GitHub Releases 或正规应用商店下载支持 Mihomo / Sing-box / Xray 较新内核的客户端，确保完整兼容 Shadowsocks、Trojan、VLESS 与 Hysteria2 协议。</li>
+            <li><strong>导入或更新订阅配置</strong>：打开客户端“配置 / 订阅”管理页，粘贴服务商后台复制的订阅链接并执行拉取；若已有旧配置，建议先点击更新确认节点列表刷新正常。</li>
+            <li><strong>设置规则分流与目标策略</strong>：在主界面选择<strong>规则模式（Rule）</strong>，确保中国大陆常见域名直连；随后在策略组中选择延迟平稳的地区节点，并按需开启系统代理或 TUN 虚拟网卡模式。</li>
+            <li><strong>保存并应用关键细节</strong>：针对「iOS Quantumult X（圈X）导入订阅链接与基础分流配置教程」涉及的平台特性，检查是否已勾选开机自启、局域网绕过或后台保活权限。</li>
+          </ol>
+
+          <h2 id="verify">三、效果验证与常见排查</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>验证项</th><th>正常现象</th><th>异常排查方向</th></tr></thead>
+              <tbody>
+                <tr><td>国内站点访问</td><td>打开速度与未开启代理时基本一致</td><td>检查是否误选了全局模式（Global）</td></tr>
+                <tr><td>海外目标站点</td><td>首屏加载顺畅，无频繁超时</td><td>切换同地区其他入口节点或更新订阅</td></tr>
+                <tr><td>进阶排错支持</td><td>日志无大量 TLS 或 DNS 报错</td><td>查阅<a href="subscription-and-connection-troubleshooting.html">通用故障排查指南</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>相关延伸：<a href="beginner-client-setup-guide.html">新手从零上手总览</a> · <a href="split-tunneling-rules-guide.html">分流规则配置指南</a> · <a href="../wiki/what-is-airport-proxy.html">机场与订阅基础百科</a>。</p>
+        </div>
+
+        <div class="notice-box"><strong>操作安全提醒：</strong> 请勿在公开场合截图或分享完整订阅 URL；客户端软件请始终通过官方可信渠道更新（最近核验：2027-12-16）。</div>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-row">
+        <div><h2 class="footer-title">CN梯子百科（cntizihub.blog）</h2><p class="footer-desc">面向普通读者的机场梯子推荐、网络代理百科全书与实战教程知识库。</p></div>
+        <div><h3 class="footer-title">核心栏目</h3><ul class="footer-links"><li><a href="../wiki/index.html">知识库与百科条目</a></li><li><a href="../recommend/index.html">机场梯子推荐</a></li><li><a href="../rankings/index.html">机场排行</a></li><li><a href="../reviews/index.html">机场测评</a></li><li><a href="../tutorials/index.html">使用教程</a></li><li><a href="../blog/index.html">博客文章</a></li></ul></div>
+        <div><h3 class="footer-title">导航与说明</h3><ul class="footer-links"><li><a href="../categories/index.html">分类归档</a></li><li><a href="../search/index.html">站内搜索</a></li><li><a href="../about/index.html">关于本站</a></li><li><a href="../contact/index.html">联系我们</a></li><li><a href="../privacy/index.html">隐私说明</a></li><li><a href="../sitemap.xml">站点地图 (Sitemap)</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2027 CN梯子百科 (cntizihub.blog).</span><span>本站内容仅作技术科普与信息整理。</span></div>
+    </div>
+  </footer>
+  <script src="../js/nav.js"></script>
+</body>
+</html>

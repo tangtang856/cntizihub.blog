@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>订阅更新失败与常见连接故障排查指南 | CN梯子百科</title>
+  <meta name="description" content="系统梳理订阅拉取报错、节点全部超时、部分网页打不开与晚高峰卡顿四类高频问题的排查步骤与解决办法。" />
+  <link rel="canonical" href="https://cntizihub.blog/tutorials/subscription-and-connection-troubleshooting.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <meta name="robots" content="index, follow" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳转到正文内容</a>
+
+  <header class="float-header">
+    <div class="float-bar">
+      <a class="brand-mark" href="../index.html">
+        <img src="../favicon.svg" alt="" width="24" height="24" aria-hidden="true" />
+        <span>CN梯子百科</span>
+        <span class="brand-tag">cntizihub.blog</span>
+      </a>
+      <nav class="pill-nav" aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../wiki/index.html">知识百科</a>
+        <a href="../recommend/index.html">机场推荐</a>
+        <a href="../rankings/index.html">机场排行</a>
+        <a href="../reviews/index.html">机场测评</a>
+        <a href="../tutorials/index.html" aria-current="page">使用教程</a>
+        <a href="../blog/index.html">博客文章</a>
+        <a href="../categories/index.html">分类归档</a>
+      </nav>
+      <div class="bar-right">
+        <button type="button" class="bar-contact" id="contact-modal-btn" data-contact-href="../contact/index.html" aria-haspopup="dialog">✉ 联络我们</button><a class="bar-search" href="../search/index.html" aria-label="站内搜索">⌕ 搜索</a>
+        <button type="button" class="menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-panel">菜单</button>
+      </div>
+    </div>
+    <nav class="mobile-panel" id="mobile-panel" aria-label="移动端导航">
+      <ul>
+        <li><a href="../index.html">首页</a></li>
+        <li><a href="../wiki/index.html">知识百科</a></li>
+        <li><a href="../recommend/index.html">机场推荐</a></li>
+        <li><a href="../rankings/index.html">机场排行</a></li>
+        <li><a href="../reviews/index.html">机场测评</a></li>
+        <li><a href="../tutorials/index.html" aria-current="page">使用教程</a></li>
+        <li><a href="../blog/index.html">博客文章</a></li>
+        <li><a href="../categories/index.html">分类归档</a></li>
+        <li><a href="../search/index.html">站内搜索</a></li>
+        <li><a href="../about/index.html">关于本站</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" class="stage">
+    <div class="reader-wrap">
+<nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="../index.html">首页</a></li><li><a href="index.html">使用教程</a></li><li><span aria-current="page">订阅更新失败与常见故障排查</span></li></ol></nav>
+      <article class="doc-article">
+          <header class="article-header">
+            <div class="card-meta"><a class="badge" href="index.html">使用教程</a><a class="badge badge-neutral" href="../categories/troubleshooting.html">故障排查</a><span class="badge badge-neutral">排错指南 · 约 8 分钟</span></div>
+            <h1>订阅更新失败与常见连接故障排查指南</h1>
+            <div class="article-meta-bar"><span>作者：CN梯子百科编辑部</span><span>发布：<time datetime="2027-12-02">2027-12-02</time></span><span>更新：<time datetime="2027-12-16">2027-12-16</time></span></div>
+          </header>
+      <details class="inline-toc" open>
+        <summary>本页章节目录（点击展开 / 收起）</summary>
+        <ul>
+          <li><a href="#s1">订阅无法更新</a></li><li><a href="#s2">节点全部超时</a></li><li><a href="#s3">测速正常打不开网页</a></li><li><a href="#s4">晚高峰明显变慢</a></li>
+        </ul>
+      </details>
+
+          <div class="summary-box"><p class="summary-box-title">核心要点速览</p><p>遇到无法上网或订阅更新失败时，建议按“本地网络 → 系统时间 → 客户端模式与冲突软件 → 订阅与节点状态”的顺序逐层排查，90% 以上的常见故障可在 5 分钟内定位。</p></div>
+
+          <div class="prose">
+            <h2 id="s1">场景一：订阅链接无法更新 / 拉取报错</h2>
+            <ol>
+              <li>切换手机流量热点尝试更新，或确认服务商官网是否公布了新的备用订阅域名。</li>
+              <li>核对客户端格式（Clash 订阅 vs 通用订阅）。</li>
+              <li>登录面板确认套餐未到期、流量未耗尽且订阅未被手动重置。</li>
+            </ol>
+
+            <h2 id="s2">场景二：节点全部显示超时（Timeout）</h2>
+            <ol>
+              <li><strong>校准系统时间</strong>：误差超过 60 秒常导致加密协议握手失败。</li>
+              <li><strong>关闭冲突软件</strong>：排查是否同时开启了其他 VPN 或代理插件。</li>
+              <li><strong>升级客户端内核</strong>：旧版客户端可能无法识别 VLESS Reality 或 Hysteria2 新节点。</li>
+            </ol>
+
+            <h2 id="s3">场景三：测速正常，但浏览器打不开页面</h2>
+            <p>确认客户端“系统代理”开关已开启，检查浏览器是否安装了冲突的代理扩展，并尝试刷新本地 DNS 缓存。</p>
+
+            <h2 id="s4">场景四：白天正常、晚高峰明显变慢</h2>
+            <p>优先切换不同地区入口节点；若原机场以普通直连为主，可参考<a href="../wiki/iplc-iepl-vs-relay-lines.html">直连、中转与专线区别百科</a>及<a href="../recommend/index.html">机场梯子推荐指南</a>评估升级方案。</p>
+          </div>
+        </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-row">
+        <div>
+          <h2 class="footer-title">CN梯子百科（cntizihub.blog）</h2>
+          <p class="footer-desc">面向普通读者的机场梯子推荐、网络代理百科全书与实战教程知识库。纯静态构建，支持本地直接预览与极速上线。</p>
+          <p class="footer-desc">联系邮箱：<a href="mailto:xintangtang888@gmail.com">xintangtang888@gmail.com</a></p>
+        </div>
+        <div>
+          <h3 class="footer-title">核心栏目</h3>
+          <ul class="footer-links">
+            <li><a href="../wiki/index.html">知识库与百科条目</a></li>
+            <li><a href="../recommend/index.html">机场梯子推荐</a></li>
+            <li><a href="../rankings/index.html">机场排行</a></li>
+            <li><a href="../reviews/index.html">机场测评</a></li>
+            <li><a href="../tutorials/index.html">使用教程</a></li>
+            <li><a href="../blog/index.html">博客文章</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">导航与说明</h3>
+          <ul class="footer-links">
+            <li><a href="../categories/index.html">分类归档</a></li>
+            <li><a href="../search/index.html">站内搜索</a></li>
+            <li><a href="../about/index.html">关于本站</a></li>
+            <li><a href="../contact/index.html">联系我们</a></li>
+            <li><a href="../privacy/index.html">隐私说明</a></li>
+            <li><a href="../sitemap.xml">站点地图 (Sitemap)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 CN梯子百科 (cntizihub.blog). 保留所有权利。</span>
+        <span>本站内容仅作技术科普与信息整理。</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/nav.js"></script>
+
+</body>
+</html>

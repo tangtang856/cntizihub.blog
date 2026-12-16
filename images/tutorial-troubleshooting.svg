@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="订阅更新失败与连接超时分层排查图">
+  <rect width="960" height="540" fill="#1c1215"/>
+  <g transform="translate(95, 92)" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect width="770" height="82" rx="14" fill="#2c1a20" stroke="#fb7185" stroke-width="1.8"/>
+    <text x="30" y="48" fill="#ffe4e6" font-size="20" font-weight="700">1. 检查本地网络与系统时间（误差 &gt; 60 秒常致握手超时）</text>
+
+    <rect y="106" width="770" height="82" rx="14" fill="#2c1d18" stroke="#fb923c" stroke-width="1.8"/>
+    <text x="30" y="154" fill="#ffedd5" font-size="20" font-weight="700">2. 排查软件冲突（关闭多余 VPN、浏览器代理插件）</text>
+
+    <rect y="212" width="770" height="82" rx="14" fill="#262015" stroke="#fbbf24" stroke-width="1.8"/>
+    <text x="30" y="260" fill="#fef3c7" font-size="20" font-weight="700">3. 核对客户端内核版本与订阅格式，刷新本地 DNS</text>
+
+    <rect y="318" width="770" height="82" rx="14" fill="#132928" stroke="#34d399" stroke-width="1.8"/>
+    <text x="30" y="366" fill="#d1fae5" font-size="20" font-weight="700">4. 切换备用入口地区或检查服务商公告栏维护状态</text>
+  </g>
+</svg>

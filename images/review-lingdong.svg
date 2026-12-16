@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="灵动云 机场测评信息图">
+  <defs>
+    <linearGradient id="bg-lingdong" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18142c"/><stop offset="100%" stop-color="#262047"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg-lingdong)"/>
+  <ellipse cx='780' cy='165' rx='96' ry='42' transform='rotate(-22 780 165)' fill='none' stroke='#818cf8' stroke-width='2.5'/><circle cx='780' cy='165' r='28' fill='#818cf8' fill-opacity='0.3' stroke='#818cf8'/>
+  <rect x="64" y="62" width="160" height="36" rx="18" fill="#818cf8" fill-opacity="0.18" stroke="#818cf8" stroke-opacity="0.6"/>
+  <text x="144" y="86" text-anchor="middle" fill="#818cf8" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">评分 9.2 / 10</text>
+  <text x="64" y="168" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="44" font-weight="700">灵动云</text>
+  <text x="64" y="216" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22">优化节点</text>
+  <g transform="translate(64, 305)" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect width="260" height="156" rx="14" fill="#090d16" fill-opacity="0.55" stroke="#818cf8" stroke-opacity="0.4"/>
+    <text x="24" y="46" fill="#94a3b8" font-size="16">起步价格</text>
+    <text x="24" y="102" fill="#818cf8" font-size="34" font-weight="700">¥20/月起</text>
+    <text x="24" y="136" fill="#cbd5e1" font-size="14">月付起步参考</text>
+
+    <rect x="286" width="260" height="156" rx="14" fill="#090d16" fill-opacity="0.55" stroke="#818cf8" stroke-opacity="0.4"/>
+    <text x="310" y="46" fill="#94a3b8" font-size="16">入门可用流量</text>
+    <text x="310" y="102" fill="#ffffff" font-size="34" font-weight="700">100 GB/月</text>
+    <text x="310" y="136" fill="#cbd5e1" font-size="14">单月流量配额</text>
+
+    <rect x="572" width="260" height="156" rx="14" fill="#090d16" fill-opacity="0.55" stroke="#818cf8" stroke-opacity="0.4"/>
+    <text x="596" y="46" fill="#94a3b8" font-size="16">单 GB 均价</text>
+    <text x="596" y="102" fill="#f8fafc" font-size="34" font-weight="700">¥0.20/GB</text>
+    <text x="596" y="136" fill="#cbd5e1" font-size="14">按入门档折算</text>
+  </g>
+</svg>

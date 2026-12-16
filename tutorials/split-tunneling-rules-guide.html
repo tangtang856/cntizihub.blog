@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>分流规则配置指南：让国内直连与海外代理各司其职 | CN梯子百科</title>
+  <meta name="description" content="讲解代理客户端中规则模式（Rule）、策略组与常见分流场景（办公、流媒体、AI 服务）的配置思路与最佳实践。" />
+  <link rel="canonical" href="https://cntizihub.blog/tutorials/split-tunneling-rules-guide.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <meta name="robots" content="index, follow" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳转到正文内容</a>
+
+  <header class="float-header">
+    <div class="float-bar">
+      <a class="brand-mark" href="../index.html">
+        <img src="../favicon.svg" alt="" width="24" height="24" aria-hidden="true" />
+        <span>CN梯子百科</span>
+        <span class="brand-tag">cntizihub.blog</span>
+      </a>
+      <nav class="pill-nav" aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../wiki/index.html">知识百科</a>
+        <a href="../recommend/index.html">机场推荐</a>
+        <a href="../rankings/index.html">机场排行</a>
+        <a href="../reviews/index.html">机场测评</a>
+        <a href="../tutorials/index.html" aria-current="page">使用教程</a>
+        <a href="../blog/index.html">博客文章</a>
+        <a href="../categories/index.html">分类归档</a>
+      </nav>
+      <div class="bar-right">
+        <button type="button" class="bar-contact" id="contact-modal-btn" data-contact-href="../contact/index.html" aria-haspopup="dialog">✉ 联络我们</button><a class="bar-search" href="../search/index.html" aria-label="站内搜索">⌕ 搜索</a>
+        <button type="button" class="menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-panel">菜单</button>
+      </div>
+    </div>
+    <nav class="mobile-panel" id="mobile-panel" aria-label="移动端导航">
+      <ul>
+        <li><a href="../index.html">首页</a></li>
+        <li><a href="../wiki/index.html">知识百科</a></li>
+        <li><a href="../recommend/index.html">机场推荐</a></li>
+        <li><a href="../rankings/index.html">机场排行</a></li>
+        <li><a href="../reviews/index.html">机场测评</a></li>
+        <li><a href="../tutorials/index.html" aria-current="page">使用教程</a></li>
+        <li><a href="../blog/index.html">博客文章</a></li>
+        <li><a href="../categories/index.html">分类归档</a></li>
+        <li><a href="../search/index.html">站内搜索</a></li>
+        <li><a href="../about/index.html">关于本站</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" class="stage">
+    <div class="reader-wrap">
+<nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="../index.html">首页</a></li><li><a href="index.html">使用教程</a></li><li><span aria-current="page">分流规则配置指南</span></li></ol></nav>
+      <article class="doc-article">
+          <header class="article-header">
+            <div class="card-meta"><a class="badge" href="index.html">使用教程</a><a class="badge badge-neutral" href="../categories/client-tutorials.html">客户端教程</a><span class="badge badge-neutral">进阶配置 · 约 12 分钟</span></div>
+            <h1>分流规则配置指南：让国内直连与海外代理各司其职</h1>
+            <div class="article-meta-bar"><span>作者：CN梯子百科编辑部</span><span>发布：<time datetime="2027-11-26">2027-11-26</time></span><span>更新：<time datetime="2027-12-16">2027-12-16</time></span></div>
+          </header>
+      <details class="inline-toc" open>
+        <summary>本页章节目录（点击展开 / 收起）</summary>
+        <ul>
+          <li><a href="#groups">常见策略组结构</a></li><li><a href="#tips">实用配置建议</a></li>
+        </ul>
+      </details>
+
+          <div class="summary-box"><p class="summary-box-title">核心要点速览</p><p>合理的分流规则能够让国内站点直连、海外常规站点走主力节点、特定 AI 或流媒体服务走专用地区节点，从而同时提升访问速度、节省流量并减少账号风控。</p></div>
+
+          <div class="prose">
+            <h2 id="groups">常见策略组结构</h2>
+            <ol>
+              <li><strong>节点选择（Proxy / Select）</strong>：兜底主力组，日常默认选香港、日本或新加坡等低延迟节点。</li>
+              <li><strong>国内直连（DIRECT）</strong>：匹配中国大陆常见域名与 IP 段，直接走本地宽带。</li>
+              <li><strong>AI 服务专用组</strong>：将部分对地区有限制的 AI 平台单独指向美国、日本或新加坡节点。</li>
+              <li><strong>流媒体分组（Streaming）</strong>：为 Netflix、Disney+、YouTube 等指定解锁效果更好的地区节点。</li>
+            </ol>
+
+            <h2 id="tips">实用配置建议</h2>
+            <ul>
+              <li>日常始终保持<strong>规则模式（Rule）</strong>，不要长期停留在全局模式。</li>
+              <li>为办公与 AI 服务固定单一稳定地区出口，避免频繁切换 IP 触发安全校验。</li>
+              <li>同一设备避免叠加多个代理插件或 VPN，减少端口冲突。</li>
+            </ul>
+            <p>如遇规则未生效或连接异常，请查阅：<a href="subscription-and-connection-troubleshooting.html">订阅更新失败与常见连接故障排查指南</a>。</p>
+          </div>
+          <div class="notice-box"><strong>信息来源与时效说明：</strong> 规则语法以主流 Mihomo / Clash 规则体系为示例（最近核验：2027-12-16）。</div>
+        </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-row">
+        <div>
+          <h2 class="footer-title">CN梯子百科（cntizihub.blog）</h2>
+          <p class="footer-desc">面向普通读者的机场梯子推荐、网络代理百科全书与实战教程知识库。纯静态构建，支持本地直接预览与极速上线。</p>
+          <p class="footer-desc">联系邮箱：<a href="mailto:xintangtang888@gmail.com">xintangtang888@gmail.com</a></p>
+        </div>
+        <div>
+          <h3 class="footer-title">核心栏目</h3>
+          <ul class="footer-links">
+            <li><a href="../wiki/index.html">知识库与百科条目</a></li>
+            <li><a href="../recommend/index.html">机场梯子推荐</a></li>
+            <li><a href="../rankings/index.html">机场排行</a></li>
+            <li><a href="../reviews/index.html">机场测评</a></li>
+            <li><a href="../tutorials/index.html">使用教程</a></li>
+            <li><a href="../blog/index.html">博客文章</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">导航与说明</h3>
+          <ul class="footer-links">
+            <li><a href="../categories/index.html">分类归档</a></li>
+            <li><a href="../search/index.html">站内搜索</a></li>
+            <li><a href="../about/index.html">关于本站</a></li>
+            <li><a href="../contact/index.html">联系我们</a></li>
+            <li><a href="../privacy/index.html">隐私说明</a></li>
+            <li><a href="../sitemap.xml">站点地图 (Sitemap)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 CN梯子百科 (cntizihub.blog). 保留所有权利。</span>
+        <span>本站内容仅作技术科普与信息整理。</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/nav.js"></script>
+
+</body>
+</html>

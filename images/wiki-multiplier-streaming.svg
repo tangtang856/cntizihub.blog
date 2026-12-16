@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="节点倍率折算与流媒体地区解锁示意图">
+  <rect width="960" height="540" fill="#0f172a"/>
+  <g transform="translate(80, 96)" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect width="370" height="348" rx="18" fill="#172036" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="32" y="58" fill="#fbbf24" font-size="22" font-weight="700">节点流量倍率</text>
+    <text x="32" y="116" fill="#34d399" font-size="28" font-weight="700">0.5x</text><text x="120" y="116" fill="#cbd5e1" font-size="16">下载省流节点</text>
+    <text x="32" y="186" fill="#38bdf8" font-size="28" font-weight="700">1.0x</text><text x="120" y="186" fill="#f8fafc" font-size="16">常规主力标准扣费</text>
+    <text x="32" y="256" fill="#f87171" font-size="28" font-weight="700">2.0x+</text><text x="120" y="256" fill="#cbd5e1" font-size="16">稀缺专线 / 高成本地区</text>
+
+    <rect x="430" width="370" height="348" rx="18" fill="#172036" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="462" y="58" fill="#38bdf8" font-size="22" font-weight="700">流媒体地区解锁</text>
+    <rect x="462" y="96" width="140" height="44" rx="22" fill="#0c4a6e"/><text x="532" y="124" text-anchor="middle" fill="#e0f2fe" font-size="16" font-weight="600">原生住宅 IP</text>
+    <rect x="620" y="96" width="140" height="44" rx="22" fill="#1e293b"/><text x="690" y="124" text-anchor="middle" fill="#cbd5e1" font-size="16" font-weight="600">DNS 落地解锁</text>
+    <text x="462" y="196" fill="#cbd5e1" font-size="16">· 港 / 台 / 日 / 新 / 美片库覆盖</text>
+    <text x="462" y="236" fill="#cbd5e1" font-size="16">· 4K 码率需关注单线程速率</text>
+    <text x="462" y="276" fill="#cbd5e1" font-size="16">· 日常办公优先干净常规出口</text>
+  </g>
+</svg>

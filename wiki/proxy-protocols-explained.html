@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>常见代理协议解析：Shadowsocks、Trojan、VLESS 与 Hysteria2 | CN梯子百科</title>
+  <meta name="description" content="通俗拆解 Shadowsocks、Trojan、VLESS（Reality）与 Hysteria2 四类常见代理协议的特点、优势与客户端兼容情况。" />
+  <link rel="canonical" href="https://cntizihub.blog/wiki/proxy-protocols-explained.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <meta name="robots" content="index, follow" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳转到正文内容</a>
+
+  <header class="float-header">
+    <div class="float-bar">
+      <a class="brand-mark" href="../index.html">
+        <img src="../favicon.svg" alt="" width="24" height="24" aria-hidden="true" />
+        <span>CN梯子百科</span>
+        <span class="brand-tag">cntizihub.blog</span>
+      </a>
+      <nav class="pill-nav" aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../wiki/index.html" aria-current="page">知识百科</a>
+        <a href="../recommend/index.html">机场推荐</a>
+        <a href="../rankings/index.html">机场排行</a>
+        <a href="../reviews/index.html">机场测评</a>
+        <a href="../tutorials/index.html">使用教程</a>
+        <a href="../blog/index.html">博客文章</a>
+        <a href="../categories/index.html">分类归档</a>
+      </nav>
+      <div class="bar-right">
+        <button type="button" class="bar-contact" id="contact-modal-btn" data-contact-href="../contact/index.html" aria-haspopup="dialog">✉ 联络我们</button><a class="bar-search" href="../search/index.html" aria-label="站内搜索">⌕ 搜索</a>
+        <button type="button" class="menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-panel">菜单</button>
+      </div>
+    </div>
+    <nav class="mobile-panel" id="mobile-panel" aria-label="移动端导航">
+      <ul>
+        <li><a href="../index.html">首页</a></li>
+        <li><a href="../wiki/index.html" aria-current="page">知识百科</a></li>
+        <li><a href="../recommend/index.html">机场推荐</a></li>
+        <li><a href="../rankings/index.html">机场排行</a></li>
+        <li><a href="../reviews/index.html">机场测评</a></li>
+        <li><a href="../tutorials/index.html">使用教程</a></li>
+        <li><a href="../blog/index.html">博客文章</a></li>
+        <li><a href="../categories/index.html">分类归档</a></li>
+        <li><a href="../search/index.html">站内搜索</a></li>
+        <li><a href="../about/index.html">关于本站</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" class="stage">
+    <div class="reader-wrap">
+<nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="../index.html">首页</a></li><li><a href="index.html">知识百科</a></li><li><span aria-current="page">常见代理协议解析</span></li></ol></nav>
+      <article class="doc-article">
+          <header class="article-header">
+            <div class="card-meta"><a class="badge" href="index.html">知识百科</a><a class="badge badge-neutral" href="../categories/protocols-lines.html">协议与线路</a><span class="badge badge-neutral">进阶</span></div>
+            <h1>常见代理协议解析：Shadowsocks、Trojan、VLESS 与 Hysteria2</h1>
+            <div class="article-meta-bar"><span>作者：CN梯子百科编辑部</span><span>发布：<time datetime="2027-11-18">2027-11-18</time></span><span>更新：<time datetime="2027-12-16">2027-12-16</time></span></div>
+          </header>
+      <details class="inline-toc" open>
+        <summary>本页章节目录（点击展开 / 收起）</summary>
+        <ul>
+          <li><a href="#list">四类主流协议速览</a></li><li><a href="#table">协议选型对照表</a></li>
+        </ul>
+      </details>
+
+          <div class="summary-box"><p class="summary-box-title">核心要点速览</p><p>现代机场主要使用 Shadowsocks、Trojan、VLESS 和 Hysteria2 等协议。不同协议在加密开销、弱网抗丢包能力和客户端兼容性上各有侧重，普通用户重点关注所用客户端是否完整支持即可。</p></div>
+
+          <div class="prose">
+            <h2 id="list">四类主流协议速览</h2>
+            <h3>1. Shadowsocks（SS）</h3>
+            <p>诞生较早、生态最成熟的轻量级加密代理协议。几乎所有平台与路由器客户端都原生支持，在 IEPL/IPLC 专线环境下效率极高、耗电低。</p>
+            <h3>2. Trojan</h3>
+            <p>利用标准 TLS 加密通道封装代理流量，使通信特征接近常规 HTTPS 网页访问，兼容性好且稳定性均衡。</p>
+            <h3>3. VLESS（常搭配 Reality）</h3>
+            <p>Xray 生态中的轻量级协议，结构精简、灵活性高，需要客户端内核较新（如 Mihomo / Sing-box / Xray）才能完整支持 Reality 参数。</p>
+            <h3>4. Hysteria2</h3>
+            <p>基于 UDP / QUIC 协议并引入自适应拥塞控制算法，在高丢包公网环境下吞吐提升明显；若遇运营商 UDP 限速，可切换回 TCP 类协议节点。</p>
+
+            <h2 id="table">协议选型对照表</h2>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>协议名称</th><th>底层传输</th><th>客户端兼容性</th><th>典型适用环境</th></tr></thead>
+                <tbody>
+                  <tr><td>Shadowsocks</td><td>TCP / UDP</td><td>极高</td><td>IEPL/IPLC 专线、中转线路</td></tr>
+                  <tr><td>Trojan</td><td>TCP (TLS)</td><td>很高</td><td>专线及公网中转综合环境</td></tr>
+                  <tr><td>VLESS + Reality</td><td>TCP (TLS)</td><td>高（需较新内核）</td><td>公网直连或混合中转</td></tr>
+                  <tr><td>Hysteria2</td><td>UDP (QUIC)</td><td>较高（需较新内核）</td><td>高丢包公网、大文件与视频加载</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>准备更换或升级客户端时，可参考<a href="../tutorials/beginner-client-setup-guide.html">多平台客户端上手教程</a>选择持续维护的开源内核版本。</p>
+          </div>
+
+          <div class="notice-box"><strong>信息来源与时效说明：</strong> 协议特性基于开源项目公开规范整理，客户端支持度随版本更新而变化（最近核验：2027-12-16）。</div>
+        </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-row">
+        <div>
+          <h2 class="footer-title">CN梯子百科（cntizihub.blog）</h2>
+          <p class="footer-desc">面向普通读者的机场梯子推荐、网络代理百科全书与实战教程知识库。纯静态构建，支持本地直接预览与极速上线。</p>
+          <p class="footer-desc">联系邮箱：<a href="mailto:xintangtang888@gmail.com">xintangtang888@gmail.com</a></p>
+        </div>
+        <div>
+          <h3 class="footer-title">核心栏目</h3>
+          <ul class="footer-links">
+            <li><a href="../wiki/index.html">知识库与百科条目</a></li>
+            <li><a href="../recommend/index.html">机场梯子推荐</a></li>
+            <li><a href="../rankings/index.html">机场排行</a></li>
+            <li><a href="../reviews/index.html">机场测评</a></li>
+            <li><a href="../tutorials/index.html">使用教程</a></li>
+            <li><a href="../blog/index.html">博客文章</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">导航与说明</h3>
+          <ul class="footer-links">
+            <li><a href="../categories/index.html">分类归档</a></li>
+            <li><a href="../search/index.html">站内搜索</a></li>
+            <li><a href="../about/index.html">关于本站</a></li>
+            <li><a href="../contact/index.html">联系我们</a></li>
+            <li><a href="../privacy/index.html">隐私说明</a></li>
+            <li><a href="../sitemap.xml">站点地图 (Sitemap)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 CN梯子百科 (cntizihub.blog). 保留所有权利。</span>
+        <span>本站内容仅作技术科普与信息整理。</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/nav.js"></script>
+
+</body>
+</html>

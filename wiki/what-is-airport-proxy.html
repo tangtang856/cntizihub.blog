@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>什么是“机场”与节点订阅？新手入门百科词条 | CN梯子百科</title>
+  <meta name="description" content="用通俗语言解释网络代理语境下“机场”、节点、订阅链接与代理客户端的基本概念及协作方式，帮助新手建立正确认知。" />
+  <link rel="canonical" href="https://cntizihub.blog/wiki/what-is-airport-proxy.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="什么是“机场”与节点订阅？新手入门百科词条 | CN梯子百科" />
+  <meta property="og:description" content="用通俗语言解释“机场”、节点、订阅链接与代理客户端的基本概念及协作方式。" />
+  <meta property="og:url" content="https://cntizihub.blog/wiki/what-is-airport-proxy.html" />
+  <meta property="og:image" content="https://cntizihub.blog/images/wiki-airport-concept.svg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "什么是“机场”与节点订阅？新手入门百科词条",
+    "description": "用通俗语言解释网络代理语境下“机场”、节点、订阅链接与代理客户端的基本概念及协作方式。",
+    "datePublished": "2027-11-10",
+    "dateModified": "2027-12-16",
+    "author": {"@type": "Organization", "name": "CN梯子百科编辑部"},
+    "publisher": {"@type": "Organization", "name": "CN梯子百科", "url": "https://cntizihub.blog/"}
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳转到正文内容</a>
+
+  <header class="float-header">
+    <div class="float-bar">
+      <a class="brand-mark" href="../index.html">
+        <img src="../favicon.svg" alt="" width="24" height="24" aria-hidden="true" />
+        <span>CN梯子百科</span>
+        <span class="brand-tag">cntizihub.blog</span>
+      </a>
+      <nav class="pill-nav" aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../wiki/index.html" aria-current="page">知识百科</a>
+        <a href="../recommend/index.html">机场推荐</a>
+        <a href="../rankings/index.html">机场排行</a>
+        <a href="../reviews/index.html">机场测评</a>
+        <a href="../tutorials/index.html">使用教程</a>
+        <a href="../blog/index.html">博客文章</a>
+        <a href="../categories/index.html">分类归档</a>
+      </nav>
+      <div class="bar-right">
+        <button type="button" class="bar-contact" id="contact-modal-btn" data-contact-href="../contact/index.html" aria-haspopup="dialog">✉ 联络我们</button><a class="bar-search" href="../search/index.html" aria-label="站内搜索">⌕ 搜索</a>
+        <button type="button" class="menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-panel">菜单</button>
+      </div>
+    </div>
+    <nav class="mobile-panel" id="mobile-panel" aria-label="移动端导航">
+      <ul>
+        <li><a href="../index.html">首页</a></li>
+        <li><a href="../wiki/index.html" aria-current="page">知识百科</a></li>
+        <li><a href="../recommend/index.html">机场推荐</a></li>
+        <li><a href="../rankings/index.html">机场排行</a></li>
+        <li><a href="../reviews/index.html">机场测评</a></li>
+        <li><a href="../tutorials/index.html">使用教程</a></li>
+        <li><a href="../blog/index.html">博客文章</a></li>
+        <li><a href="../categories/index.html">分类归档</a></li>
+        <li><a href="../search/index.html">站内搜索</a></li>
+        <li><a href="../about/index.html">关于本站</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" class="stage">
+    <div class="reader-wrap">
+<nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="../index.html">首页</a></li><li><a href="index.html">知识百科</a></li><li><span aria-current="page">什么是“机场”与节点订阅？</span></li></ol></nav>
+      <article class="doc-article">
+          <header class="article-header">
+            <div class="card-meta"><a class="badge" href="index.html">知识百科</a><a class="badge badge-neutral" href="../categories/basics.html">基础概念</a><span class="badge badge-neutral">入门</span></div>
+            <h1>什么是“机场”与节点订阅？新手入门百科词条</h1>
+            <div class="article-meta-bar"><span>作者：CN梯子百科编辑部</span><span>发布：<time datetime="2027-11-10">2027-11-10</time></span><span>更新：<time datetime="2027-12-16">2027-12-16</time></span></div>
+          </header>
+      <details class="inline-toc" open>
+        <summary>本页章节目录（点击展开 / 收起）</summary>
+        <ul>
+          <li><a href="#def">词条定义</a></li><li><a href="#parts">核心组成部分</a></li><li><a href="#table">常见概念对照表</a></li>
+        </ul>
+      </details>
+
+          <div class="summary-box"><p class="summary-box-title">核心要点速览</p><p>在网络代理领域，“机场”通常指提供多地区加密代理节点与统一订阅管理的服务商，用户通过本地客户端导入订阅链接，即可按规则访问不同地区的网络资源。</p></div>
+
+          <figure class="article-cover"><img src="../images/wiki-airport-concept.svg" alt="机场、订阅链接与代理客户端之间的基础概念关系图" width="960" height="540" /><figcaption>知识图谱：机场基础概念、线路架构、传输协议与实战应用的关系</figcaption></figure>
+
+          <div class="prose">
+            <h2 id="def">词条定义</h2>
+            <p>在中文互联网技术交流中，<strong>“机场”</strong>并非指航空交通枢纽，而是对提供多地区代理节点服务的平台的俗称。对于正在了解<a href="../recommend/index.html">机场梯子推荐</a>的新手而言，理解“机场—订阅—客户端”三者的分工，是避免盲目选购的第一步。</p>
+
+            <h2 id="parts">核心组成部分</h2>
+            <h3>1. 代理节点（Node）</h3>
+            <p>代理节点是部署在海外或跨境线路上的中继服务器，通常按地区命名（例如香港、日本、新加坡、美国、台湾等）。不同节点在物理距离、运营商路由和出口 IP 质量上存在差异。</p>
+            <h3>2. 订阅链接（Subscription URL）</h3>
+            <p>服务商会将全部节点打包成一个加密的 URL 链接，称为<strong>订阅链接</strong>。用户只需在客户端粘贴一次，后续节点增删或 IP 更换时，点击“更新订阅”即可同步。</p>
+            <h3>3. 代理客户端（Client）</h3>
+            <p>客户端是安装在手机或电脑上的软件，负责解析订阅链接、建立加密通道以及执行分流规则。具体步骤可参考<a href="../tutorials/beginner-client-setup-guide.html">新手客户端安装与订阅导入教程</a>。</p>
+
+            <h2 id="table">普通用户常见概念对照表</h2>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>常见术语</th><th>通俗含义</th><th>选购或使用时应关注什么</th></tr></thead>
+                <tbody>
+                  <tr><td>流量套餐</td><td>每月或指定周期内允许通过节点的加密流量上限</td><td>优先估算日常浏览与视频流量，避免过度购买</td></tr>
+                  <tr><td>节点倍率</td><td>某些高成本节点消耗流量的折算系数（如 1x、2x）</td><td>关注<a href="traffic-multiplier-and-streaming-unlock.html">节点倍率与流媒体解锁说明</a></td></tr>
+                  <tr><td>设备数限制</td><td>同一账号允许同时在线的终端数量</td><td>家庭多设备用户需重点核对是否限制 IP 数</td></tr>
+                  <tr><td>规则分流</td><td>国内网站直连、海外网站走代理的自动判断机制</td><td>正确开启规则模式可提升国内网站访问速度</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="notice-box"><strong>信息来源与时效说明：</strong> 本词条基于公开代理客户端文档与常见服务形态整理，最近核验：2027-12-16。</div>
+
+          <section style="margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--border)">
+            <h2 style="margin:0 0 0.75rem;font-size:1.25rem">常见问题解答（FAQ）</h2>
+            <div class="faq-list">
+              <details class="faq-item" open><summary>“机场”和传统单节点 VPN 有什么主要区别？</summary><p>传统商业 VPN 通常依赖官方专属 App 并按整体隧道接管流量；机场服务多采用开源代理协议，通过订阅链接下发数十个地区节点，配合第三方客户端实现精细的国内外分流。</p></details>
+              <details class="faq-item"><summary>订阅链接可以随意分享给他人吗？</summary><p>不可以。订阅链接本质上包含您的身份凭证与节点配置，一旦泄露可能导致流量被他人消耗或触发设备数风控，应妥善保管并在必要时前往面板重置。</p></details>
+            </div>
+          </section>
+
+          <section style="margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--border)">
+            <h2 style="margin:0 0 1rem;font-size:1.25rem">相关延伸阅读</h2>
+            <div class="grid-2">
+              <article class="card"><div class="card-body"><div class="card-meta"><span class="badge">知识百科</span></div><h3 class="card-title"><a href="iplc-iepl-vs-relay-lines.html">直连、公网中转与 IEPL/IPLC 专线有什么区别？</a></h3><p class="card-desc">了解为什么不同价位机场在晚高峰的稳定性差异明显。</p></div></article>
+              <article class="card"><div class="card-body"><div class="card-meta"><span class="badge">使用教程</span></div><h3 class="card-title"><a href="../tutorials/beginner-client-setup-guide.html">新手从零上手：代理客户端安装与订阅导入教程</a></h3><p class="card-desc">四步完成客户端下载、订阅导入与规则分流开启。</p></div></article>
+            </div>
+          </section>
+        </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-row">
+        <div>
+          <h2 class="footer-title">CN梯子百科（cntizihub.blog）</h2>
+          <p class="footer-desc">面向普通读者的机场梯子推荐、网络代理百科全书与实战教程知识库。纯静态构建，支持本地直接预览与极速上线。</p>
+          <p class="footer-desc">联系邮箱：<a href="mailto:xintangtang888@gmail.com">xintangtang888@gmail.com</a></p>
+        </div>
+        <div>
+          <h3 class="footer-title">核心栏目</h3>
+          <ul class="footer-links">
+            <li><a href="../wiki/index.html">知识库与百科条目</a></li>
+            <li><a href="../recommend/index.html">机场梯子推荐</a></li>
+            <li><a href="../rankings/index.html">机场排行</a></li>
+            <li><a href="../reviews/index.html">机场测评</a></li>
+            <li><a href="../tutorials/index.html">使用教程</a></li>
+            <li><a href="../blog/index.html">博客文章</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">导航与说明</h3>
+          <ul class="footer-links">
+            <li><a href="../categories/index.html">分类归档</a></li>
+            <li><a href="../search/index.html">站内搜索</a></li>
+            <li><a href="../about/index.html">关于本站</a></li>
+            <li><a href="../contact/index.html">联系我们</a></li>
+            <li><a href="../privacy/index.html">隐私说明</a></li>
+            <li><a href="../sitemap.xml">站点地图 (Sitemap)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 CN梯子百科 (cntizihub.blog). 保留所有权利。</span>
+        <span>本站内容仅作技术科普与信息整理。</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/nav.js"></script>
+
+</body>
+</html>

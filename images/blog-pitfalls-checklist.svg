@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="机场选购七条避坑检查清单图">
+  <rect width="960" height="540" fill="#1e150c"/>
+  <rect x="90" y="72" width="780" height="396" rx="18" fill="#2a1d11" stroke="#fbbf24" stroke-opacity="0.6" stroke-width="2"/>
+  <text x="136" y="136" fill="#fbbf24" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700">理性选购避坑检查清单（7 项核对）</text>
+  <g transform="translate(136, 175)" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" fill="#fef3c7">
+    <text x="0" y="28">✓ 首次购买仅选月付或小额按量包</text>
+    <text x="0" y="76">✓ 核对主力地区节点是否为 1x 标准倍率</text>
+    <text x="0" y="124">✓ 警惕“超低价无限流量全专线”与永久买断</text>
+    <text x="0" y="172">✓ 晚高峰 21:00 实测连续连接而非仅看凌晨跑分</text>
+    <text x="0" y="220">✓ 高频办公采用“主力月付 + 轻度备用”双保险</text>
+  </g>
+</svg>

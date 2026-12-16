@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="代理账号与隐私安全防护盾牌图">
+  <rect width="960" height="540" fill="#0d1b1e"/>
+  <path d="M240 120 L355 162 V275 C355 352 302 408 240 432 C178 408 125 352 125 275 V162 Z" fill="#113338" stroke="#2dd4bf" stroke-width="3.5"/>
+  <text x="240" y="270" text-anchor="middle" fill="#ccfbf1" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="28" font-weight="700">隐私防护</text>
+  <text x="240" y="308" text-anchor="middle" fill="#5eead4" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">安全守则</text>
+  <g transform="translate(420, 128)" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect width="450" height="56" rx="10" fill="#13292d" stroke="#2dd4bf" stroke-opacity="0.45"/><text x="24" y="35" fill="#e2e8f0" font-size="18">1. 使用独立邮箱与随机密码，拒绝密码复用</text>
+    <rect y="74" width="450" height="56" rx="10" fill="#13292d" stroke="#2dd4bf" stroke-opacity="0.45"/><text x="24" y="109" fill="#e2e8f0" font-size="18">2. 妥善保管订阅链接，疑似泄露立即重置</text>
+    <rect y="148" width="450" height="56" rx="10" fill="#13292d" stroke="#2dd4bf" stroke-opacity="0.45"/><text x="24" y="183" fill="#e2e8f0" font-size="18">3. 仅从官方开源仓库或商店下载客户端</text>
+    <rect y="222" width="450" height="56" rx="10" fill="#13292d" stroke="#2dd4bf" stroke-opacity="0.45"/><text x="24" y="257" fill="#e2e8f0" font-size="18">4. 敏感本地网银与支付应用保持直连分流</text>
+  </g>
+</svg>

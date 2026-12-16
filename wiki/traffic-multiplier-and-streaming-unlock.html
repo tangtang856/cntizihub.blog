@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>节点倍率与流媒体解锁是什么？选购前必懂的两项指标 | CN梯子百科</title>
+  <meta name="description" content="解释机场套餐中常见的节点流量倍率（如 0.5x、1x、2x）计算规则，以及流媒体解锁、原生 IP 与 DNS 解锁的基本逻辑。" />
+  <link rel="canonical" href="https://cntizihub.blog/wiki/traffic-multiplier-and-streaming-unlock.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <meta name="robots" content="index, follow" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳转到正文内容</a>
+
+  <header class="float-header">
+    <div class="float-bar">
+      <a class="brand-mark" href="../index.html">
+        <img src="../favicon.svg" alt="" width="24" height="24" aria-hidden="true" />
+        <span>CN梯子百科</span>
+        <span class="brand-tag">cntizihub.blog</span>
+      </a>
+      <nav class="pill-nav" aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../wiki/index.html" aria-current="page">知识百科</a>
+        <a href="../recommend/index.html">机场推荐</a>
+        <a href="../rankings/index.html">机场排行</a>
+        <a href="../reviews/index.html">机场测评</a>
+        <a href="../tutorials/index.html">使用教程</a>
+        <a href="../blog/index.html">博客文章</a>
+        <a href="../categories/index.html">分类归档</a>
+      </nav>
+      <div class="bar-right">
+        <button type="button" class="bar-contact" id="contact-modal-btn" data-contact-href="../contact/index.html" aria-haspopup="dialog">✉ 联络我们</button><a class="bar-search" href="../search/index.html" aria-label="站内搜索">⌕ 搜索</a>
+        <button type="button" class="menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-panel">菜单</button>
+      </div>
+    </div>
+    <nav class="mobile-panel" id="mobile-panel" aria-label="移动端导航">
+      <ul>
+        <li><a href="../index.html">首页</a></li>
+        <li><a href="../wiki/index.html" aria-current="page">知识百科</a></li>
+        <li><a href="../recommend/index.html">机场推荐</a></li>
+        <li><a href="../rankings/index.html">机场排行</a></li>
+        <li><a href="../reviews/index.html">机场测评</a></li>
+        <li><a href="../tutorials/index.html">使用教程</a></li>
+        <li><a href="../blog/index.html">博客文章</a></li>
+        <li><a href="../categories/index.html">分类归档</a></li>
+        <li><a href="../search/index.html">站内搜索</a></li>
+        <li><a href="../about/index.html">关于本站</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" class="stage">
+    <div class="reader-wrap">
+<nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="../index.html">首页</a></li><li><a href="index.html">知识百科</a></li><li><span aria-current="page">节点倍率与流媒体解锁</span></li></ol></nav>
+      <article class="doc-article">
+          <header class="article-header">
+            <div class="card-meta"><a class="badge" href="index.html">知识百科</a><a class="badge badge-neutral" href="../categories/basics.html">基础概念</a><span class="badge badge-neutral">入门</span></div>
+            <h1>节点倍率与流媒体解锁是什么？选购前必懂的两项指标</h1>
+            <div class="article-meta-bar"><span>作者：CN梯子百科编辑部</span><span>发布：<time datetime="2027-11-22">2027-11-22</time></span><span>更新：<time datetime="2027-12-16">2027-12-16</time></span></div>
+          </header>
+      <details class="inline-toc" open>
+        <summary>本页章节目录（点击展开 / 收起）</summary>
+        <ul>
+          <li><a href="#multiplier">什么是节点倍率？</a></li><li><a href="#streaming">什么是流媒体解锁？</a></li><li><a href="#check">选购检查清单</a></li>
+        </ul>
+      </details>
+
+          <div class="summary-box"><p class="summary-box-title">核心要点速览</p><p>节点倍率决定了每消耗 1GB 实际流量会扣除多少套餐额度；流媒体解锁则决定了海外视频平台是否允许播放特定地区的版权内容。两者直接影响真实性价比与观影体验。</p></div>
+
+          <div class="prose">
+            <h2 id="multiplier">一、什么是节点倍率？</h2>
+            <ul>
+              <li><strong>1x（标准倍率）</strong>：实际使用 1GB 流量，套餐扣除 1GB。</li>
+              <li><strong>0.5x 或 0.2x（低倍率）</strong>：实际使用 1GB 流量，仅扣除 0.5GB 或 0.2GB，常见于下载专用节点。</li>
+              <li><strong>2x 及以上（高倍率）</strong>：实际使用 1GB 流量，套餐扣除 2GB 或更多，多见于高成本跨境专线或冷门地区节点。</li>
+            </ul>
+            <blockquote><p>核对真实单价时，不能只看“每月 500GB”，还要确认日常主力节点是否为 1x 倍率。</p></blockquote>
+
+            <h2 id="streaming">二、什么是流媒体解锁？</h2>
+            <p>Netflix、Disney+、YouTube 等平台会根据出口 IP 归属地与 IP 类型决定是否展示完整片库。常见实现方式包括<strong>原生 IP（Native IP）</strong>与<strong>DNS 解锁 / 落地分流</strong>。</p>
+
+            <h2 id="check">选购检查清单</h2>
+            <ol>
+              <li>节点列表和套餐说明中是否清楚写明各节点倍率。</li>
+              <li>解锁是否覆盖您常看的地区片库，详情可参考<a href="../reviews/twilight.html">暮光网络</a>或<a href="../reviews/index.html">全部机场测评档案</a>。</li>
+              <li>日常办公建议优先选择出口干净、验证码少的常规主力节点。</li>
+            </ol>
+          </div>
+          <div class="notice-box"><strong>信息来源与时效说明：</strong> 各流媒体平台的风控策略会不定期调整，解锁状态以最新实测为准（最近核验：2027-12-16）。</div>
+        </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-row">
+        <div>
+          <h2 class="footer-title">CN梯子百科（cntizihub.blog）</h2>
+          <p class="footer-desc">面向普通读者的机场梯子推荐、网络代理百科全书与实战教程知识库。纯静态构建，支持本地直接预览与极速上线。</p>
+          <p class="footer-desc">联系邮箱：<a href="mailto:xintangtang888@gmail.com">xintangtang888@gmail.com</a></p>
+        </div>
+        <div>
+          <h3 class="footer-title">核心栏目</h3>
+          <ul class="footer-links">
+            <li><a href="../wiki/index.html">知识库与百科条目</a></li>
+            <li><a href="../recommend/index.html">机场梯子推荐</a></li>
+            <li><a href="../rankings/index.html">机场排行</a></li>
+            <li><a href="../reviews/index.html">机场测评</a></li>
+            <li><a href="../tutorials/index.html">使用教程</a></li>
+            <li><a href="../blog/index.html">博客文章</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">导航与说明</h3>
+          <ul class="footer-links">
+            <li><a href="../categories/index.html">分类归档</a></li>
+            <li><a href="../search/index.html">站内搜索</a></li>
+            <li><a href="../about/index.html">关于本站</a></li>
+            <li><a href="../contact/index.html">联系我们</a></li>
+            <li><a href="../privacy/index.html">隐私说明</a></li>
+            <li><a href="../sitemap.xml">站点地图 (Sitemap)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 CN梯子百科 (cntizihub.blog). 保留所有权利。</span>
+        <span>本站内容仅作技术科普与信息整理。</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/nav.js"></script>
+
+</body>
+</html>

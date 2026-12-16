@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="新手代理客户端四步安装流程图">
+  <rect width="960" height="540" fill="#0a1628"/>
+  <g transform="translate(65, 165)" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect width="185" height="210" rx="16" fill="#12243f" stroke="#38bdf8" stroke-width="2"/>
+    <text x="24" y="48" fill="#38bdf8" font-size="28" font-weight="700">01</text>
+    <text x="24" y="102" fill="#ffffff" font-size="20" font-weight="700">官方下载</text>
+    <text x="24" y="140" fill="#94a3b8" font-size="14">GitHub Releases</text>
+    <text x="24" y="166" fill="#94a3b8" font-size="14">或正规应用商店</text>
+
+    <rect x="215" width="185" height="210" rx="16" fill="#12243f" stroke="#2dd4bf" stroke-width="2"/>
+    <text x="239" y="48" fill="#2dd4bf" font-size="28" font-weight="700">02</text>
+    <text x="239" y="102" fill="#ffffff" font-size="20" font-weight="700">粘贴订阅</text>
+    <text x="239" y="140" fill="#94a3b8" font-size="14">复制订阅 URL</text>
+    <text x="239" y="166" fill="#94a3b8" font-size="14">一键拉取节点</text>
+
+    <rect x="430" width="185" height="210" rx="16" fill="#12243f" stroke="#a78bfa" stroke-width="2"/>
+    <text x="454" y="48" fill="#a78bfa" font-size="28" font-weight="700">03</text>
+    <text x="454" y="102" fill="#ffffff" font-size="20" font-weight="700">开启规则</text>
+    <text x="454" y="140" fill="#94a3b8" font-size="14">选择 Rule 模式</text>
+    <text x="454" y="166" fill="#94a3b8" font-size="14">打开系统代理</text>
+
+    <rect x="645" width="185" height="210" rx="16" fill="#103344" stroke="#34d399" stroke-width="2"/>
+    <text x="669" y="48" fill="#34d399" font-size="28" font-weight="700">04</text>
+    <text x="669" y="102" fill="#ffffff" font-size="20" font-weight="700">连通验证</text>
+    <text x="669" y="140" fill="#cbd5e1" font-size="14">核验国内外访问</text>
+    <text x="669" y="166" fill="#cbd5e1" font-size="14">定期更新订阅</text>
+  </g>
+</svg>

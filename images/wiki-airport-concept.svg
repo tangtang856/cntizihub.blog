@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="什么是机场与节点订阅三端协作图">
+  <rect width="960" height="540" fill="#0d172a"/>
+  <path d="M265 270 H405 M555 270 H695" stroke="#38bdf8" stroke-width="4" stroke-dasharray="10 6"/>
+  <rect x="85" y="185" width="180" height="170" rx="18" fill="#162440" stroke="#38bdf8" stroke-width="2"/>
+  <text x="175" y="255" text-anchor="middle" fill="#f8fafc" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700">本地客户端</text>
+  <text x="175" y="292" text-anchor="middle" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">解析规则与加密</text>
+
+  <rect x="405" y="185" width="150" height="170" rx="18" fill="#0f344c" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="480" y="255" text-anchor="middle" fill="#ccfbf1" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700">订阅链接</text>
+  <text x="480" y="292" text-anchor="middle" fill="#5eead4" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">同步节点列表</text>
+
+  <rect x="695" y="185" width="180" height="170" rx="18" fill="#162440" stroke="#fbbf24" stroke-width="2"/>
+  <text x="785" y="255" text-anchor="middle" fill="#fef3c7" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700">海外节点</text>
+  <text x="785" y="292" text-anchor="middle" fill="#fde68a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">港 / 日 / 新 / 美</text>
+</svg>

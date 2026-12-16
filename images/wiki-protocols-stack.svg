@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="四大主流代理协议技术栈分层图">
+  <rect width="960" height="540" fill="#131127"/>
+  <g transform="translate(90, 92)" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect width="780" height="74" rx="12" fill="#1e1b4b" stroke="#818cf8" stroke-width="1.8"/>
+    <text x="32" y="45" fill="#e0e7ff" font-size="22" font-weight="700">Shadowsocks (SS / SS-2022)</text>
+    <text x="748" y="45" text-anchor="end" fill="#a5b4fc" font-size="16">TCP/UDP · 专线轻量兼容王</text>
+
+    <rect y="96" width="780" height="74" rx="12" fill="#172554" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="32" y="141" fill="#e0f2fe" font-size="22" font-weight="700">Trojan (TLS 伪装)</text>
+    <text x="748" y="141" text-anchor="end" fill="#7dd3fc" font-size="16">标准 HTTPS 特征 · 综合均衡</text>
+
+    <rect y="192" width="780" height="74" rx="12" fill="#132a3e" stroke="#2dd4bf" stroke-width="1.8"/>
+    <text x="32" y="237" fill="#ccfbf1" font-size="22" font-weight="700">VLESS + Reality</text>
+    <text x="748" y="237" text-anchor="end" fill="#5eead4" font-size="16">精简无冗余 · 公网抗探测强</text>
+
+    <rect y="288" width="780" height="74" rx="12" fill="#271c19" stroke="#fbbf24" stroke-width="1.8"/>
+    <text x="32" y="333" fill="#fef3c7" font-size="22" font-weight="700">Hysteria2 (QUIC / UDP)</text>
+    <text x="748" y="333" text-anchor="end" fill="#fde68a" font-size="16">弱网高丢包环境吞吐加速</text>
+  </g>
+</svg>

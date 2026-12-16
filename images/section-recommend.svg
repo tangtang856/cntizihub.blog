@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="机场梯子推荐场景决策罗盘">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17142b"/><stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#g2)"/>
+  <circle cx="480" cy="270" r="185" fill="none" stroke="#fbbf24" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="8 8"/>
+  <circle cx="480" cy="270" r="118" fill="none" stroke="#fbbf24" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="480" cy="270" r="64" fill="#fbbf24" fill-opacity="0.18" stroke="#fbbf24" stroke-width="2.5"/>
+  <text x="480" y="264" text-anchor="middle" fill="#fef3c7" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700">场景选型</text>
+  <text x="480" y="290" text-anchor="middle" fill="#fbbf24" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14">机场梯子推荐</text>
+
+  <rect x="86" y="102" width="210" height="86" rx="14" fill="#252156" stroke="#fbbf24" stroke-opacity="0.5"/>
+  <text x="191" y="138" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700">新手轻度入门</text>
+  <text x="191" y="166" text-anchor="middle" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14">低门槛月付 · 稳定中转</text>
+
+  <rect x="664" y="102" width="210" height="86" rx="14" fill="#252156" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="769" y="138" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700">跨境办公与 AI</text>
+  <text x="769" y="166" text-anchor="middle" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14">IEPL 专线 · 干净出口 IP</text>
+
+  <rect x="86" y="352" width="210" height="86" rx="14" fill="#252156" stroke="#a78bfa" stroke-opacity="0.5"/>
+  <text x="191" y="388" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700">4K 流媒体观影</text>
+  <text x="191" y="416" text-anchor="middle" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14">大流量 · 多地区解锁</text>
+
+  <rect x="664" y="352" width="210" height="86" rx="14" fill="#252156" stroke="#34d399" stroke-opacity="0.5"/>
+  <text x="769" y="388" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700">家庭多设备共享</text>
+  <text x="769" y="416" text-anchor="middle" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14">宽松设备数 · 协议全兼容</text>
+</svg>
